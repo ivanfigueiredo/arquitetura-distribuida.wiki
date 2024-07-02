@@ -1,5 +1,3 @@
-# Introdução
-
 ## Visão Geral
 
 Este documento descreve a arquitetura do sistema de gerenciamento de despesas. Este sistema permite que os usuários cadastrem-se utilizando um e-mail e senha, façam um cadastro completo com informações adicionais, gerenciem suas contas, registrem despesas e efetuem pagamentos. A documentação destina-se a desenvolvedores, arquitetos de software e a equipe de suporte que será responsável pela manutenção do sistema.
